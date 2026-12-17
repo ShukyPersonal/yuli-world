@@ -2,6 +2,16 @@
 
 A voice-controlled Hebrew math game for a child who can count but can’t yet read or use a trackpad. Built with Codex for a Mac at home.
 
+## Want to make this for your own child?
+
+You can. This copy was made for one child, and an agent can make one for yours: their name, Hebrew that matches them, a voice, and an app on your Mac.
+
+The steps for the agent are in [AGENTS.md](AGENTS.md). You do not have to follow them yourself. Open this folder with your agent and paste:
+
+```
+Read AGENTS.md and follow it from the top. Before you change any files, ask me the questions under "Ask the parent first". Then personalize this Hebrew voice math game for my child, create the narration, build it, and check that it runs. Keep API keys, recordings, and the speech model out of git.
+```
+
 ![Lulu with four strawberries on one side and two on the other](gameplay.png)
 
 [Read the project story](https://shuky-ai-portfolio.ashuky.chatgpt.site/projects/yuli-math.html) · [מדריך בעברית](README.he.md)
