@@ -1,0 +1,1046 @@
+{
+  "intro.mp3": {
+    "world": "cafe",
+    "key": "intro"
+  },
+  "cafe.mp3": {
+    "world": "cafe",
+    "key": "cafe"
+  },
+  "count0.mp3": {
+    "world": "cafe",
+    "key": "count0"
+  },
+  "digit.mp3": {
+    "world": "cafe",
+    "key": "digit"
+  },
+  "compare.mp3": {
+    "world": "cafe",
+    "key": "compare"
+  },
+  "yes0.mp3": {
+    "world": "cafe",
+    "key": "yes0"
+  },
+  "yes1.mp3": {
+    "world": "cafe",
+    "key": "yes1"
+  },
+  "yes2.mp3": {
+    "world": "cafe",
+    "key": "yes2"
+  },
+  "yes3.mp3": {
+    "world": "cafe",
+    "key": "yes3"
+  },
+  "help.mp3": {
+    "world": "cafe",
+    "key": "help"
+  },
+  "again.mp3": {
+    "world": "cafe",
+    "key": "again"
+  },
+  "answer.mp3": {
+    "world": "cafe",
+    "key": "answer"
+  },
+  "bye.mp3": {
+    "world": "cafe",
+    "key": "bye"
+  },
+  "pause.mp3": {
+    "world": "cafe",
+    "key": "pause"
+  },
+  "listen.mp3": {
+    "world": "cafe",
+    "key": "listen"
+  },
+  "more.mp3": {
+    "world": "cafe",
+    "key": "more"
+  },
+  "1.mp3": {
+    "world": "cafe",
+    "key": "1"
+  },
+  "2.mp3": {
+    "world": "cafe",
+    "key": "2"
+  },
+  "3.mp3": {
+    "world": "cafe",
+    "key": "3"
+  },
+  "4.mp3": {
+    "world": "cafe",
+    "key": "4"
+  },
+  "5.mp3": {
+    "world": "cafe",
+    "key": "5"
+  },
+  "6.mp3": {
+    "world": "cafe",
+    "key": "6"
+  },
+  "7.mp3": {
+    "world": "cafe",
+    "key": "7"
+  },
+  "8.mp3": {
+    "world": "cafe",
+    "key": "8"
+  },
+  "9.mp3": {
+    "world": "cafe",
+    "key": "9"
+  },
+  "10.mp3": {
+    "world": "cafe",
+    "key": "10"
+  },
+  "add0.mp3": {
+    "world": "cafe",
+    "key": "add0"
+  },
+  "sub0.mp3": {
+    "world": "cafe",
+    "key": "sub0"
+  },
+  "check1.mp3": {
+    "world": "cafe",
+    "key": "check1"
+  },
+  "check2.mp3": {
+    "world": "cafe",
+    "key": "check2"
+  },
+  "check3.mp3": {
+    "world": "cafe",
+    "key": "check3"
+  },
+  "check4.mp3": {
+    "world": "cafe",
+    "key": "check4"
+  },
+  "check5.mp3": {
+    "world": "cafe",
+    "key": "check5"
+  },
+  "check6.mp3": {
+    "world": "cafe",
+    "key": "check6"
+  },
+  "check7.mp3": {
+    "world": "cafe",
+    "key": "check7"
+  },
+  "check8.mp3": {
+    "world": "cafe",
+    "key": "check8"
+  },
+  "check9.mp3": {
+    "world": "cafe",
+    "key": "check9"
+  },
+  "check10.mp3": {
+    "world": "cafe",
+    "key": "check10"
+  },
+  "addSingle0.mp3": {
+    "world": "cafe",
+    "key": "addSingle0"
+  },
+  "subSingle0.mp3": {
+    "world": "cafe",
+    "key": "subSingle0"
+  },
+  "explain.mp3": {
+    "world": "cafe",
+    "key": "explain"
+  },
+  "egg.mp3": {
+    "world": "cafe",
+    "key": "egg"
+  },
+  "albumAsk.mp3": {
+    "world": "cafe",
+    "key": "albumAsk"
+  },
+  "special.mp3": {
+    "world": "cafe",
+    "key": "special"
+  },
+  "pet0.mp3": {
+    "world": "cafe",
+    "key": "pet0"
+  },
+  "pet1.mp3": {
+    "world": "cafe",
+    "key": "pet1"
+  },
+  "pet2.mp3": {
+    "world": "cafe",
+    "key": "pet2"
+  },
+  "pet3.mp3": {
+    "world": "cafe",
+    "key": "pet3"
+  },
+  "pet4.mp3": {
+    "world": "cafe",
+    "key": "pet4"
+  },
+  "pet5.mp3": {
+    "world": "cafe",
+    "key": "pet5"
+  },
+  "pet6.mp3": {
+    "world": "cafe",
+    "key": "pet6"
+  },
+  "pet7.mp3": {
+    "world": "cafe",
+    "key": "pet7"
+  },
+  "pet8.mp3": {
+    "world": "cafe",
+    "key": "pet8"
+  },
+  "pet9.mp3": {
+    "world": "cafe",
+    "key": "pet9"
+  },
+  "pet10.mp3": {
+    "world": "cafe",
+    "key": "pet10"
+  },
+  "pet11.mp3": {
+    "world": "cafe",
+    "key": "pet11"
+  },
+  "effort0.mp3": {
+    "world": "cafe",
+    "key": "effort0"
+  },
+  "effort1.mp3": {
+    "world": "cafe",
+    "key": "effort1"
+  },
+  "effort2.mp3": {
+    "world": "cafe",
+    "key": "effort2"
+  },
+  "plus2.mp3": {
+    "world": "cafe",
+    "key": "plus20"
+  },
+  "minus2.mp3": {
+    "world": "cafe",
+    "key": "minus20"
+  },
+  "plus3.mp3": {
+    "world": "cafe",
+    "key": "plus30"
+  },
+  "minus3.mp3": {
+    "world": "cafe",
+    "key": "minus30"
+  },
+  "plus4.mp3": {
+    "world": "cafe",
+    "key": "plus40"
+  },
+  "minus4.mp3": {
+    "world": "cafe",
+    "key": "minus40"
+  },
+  "predict.mp3": {
+    "world": "cafe",
+    "key": "predict"
+  },
+  "pair.mp3": {
+    "world": "cafe",
+    "key": "pair"
+  },
+  "quick.mp3": {
+    "world": "cafe",
+    "key": "quick"
+  },
+  "both.mp3": {
+    "world": "cafe",
+    "key": "both"
+  },
+  "hidden.mp3": {
+    "world": "cafe",
+    "key": "hidden"
+  },
+  "estimate.mp3": {
+    "world": "cafe",
+    "key": "estimate"
+  },
+  "gap.mp3": {
+    "world": "cafe",
+    "key": "gap"
+  },
+  "only.mp3": {
+    "world": "cafe",
+    "key": "only"
+  },
+  "onward.mp3": {
+    "world": "cafe",
+    "key": "onward"
+  },
+  "remain.mp3": {
+    "world": "cafe",
+    "key": "remain"
+  },
+  "look.mp3": {
+    "world": "cafe",
+    "key": "look"
+  },
+  "againSlow.mp3": {
+    "world": "cafe",
+    "key": "againSlow"
+  },
+  "peek.mp3": {
+    "world": "cafe",
+    "key": "peek"
+  },
+  "redWin.mp3": {
+    "world": "cafe",
+    "key": "redWin"
+  },
+  "blueWin.mp3": {
+    "world": "cafe",
+    "key": "blueWin"
+  },
+  "cue.mp3": {
+    "world": "cafe",
+    "key": "cue"
+  },
+  "step.mp3": {
+    "world": "cafe",
+    "key": "step"
+  },
+  "colorPair.mp3": {
+    "world": "cafe",
+    "key": "colorPair"
+  },
+  "11.mp3": {
+    "world": "cafe",
+    "key": "11"
+  },
+  "12.mp3": {
+    "world": "cafe",
+    "key": "12"
+  },
+  "smaller.mp3": {
+    "world": "cafe",
+    "key": "smaller"
+  },
+  "pairLess.mp3": {
+    "world": "cafe",
+    "key": "pairLess"
+  },
+  "v1kintro.mp3": {
+    "world": "magic",
+    "key": "intro"
+  },
+  "v1kmagic.mp3": {
+    "world": "magic",
+    "key": "magic"
+  },
+  "v1kcount1.mp3": {
+    "world": "magic",
+    "key": "count1"
+  },
+  "v1kdigit.mp3": {
+    "world": "magic",
+    "key": "digit"
+  },
+  "v1kcompare.mp3": {
+    "world": "magic",
+    "key": "compare"
+  },
+  "v1kyes0.mp3": {
+    "world": "magic",
+    "key": "yes0"
+  },
+  "v1kyes1.mp3": {
+    "world": "magic",
+    "key": "yes1"
+  },
+  "v1kyes2.mp3": {
+    "world": "magic",
+    "key": "yes2"
+  },
+  "v1kyes3.mp3": {
+    "world": "magic",
+    "key": "yes3"
+  },
+  "v1khelp.mp3": {
+    "world": "magic",
+    "key": "help"
+  },
+  "v1kagain.mp3": {
+    "world": "magic",
+    "key": "again"
+  },
+  "v1kanswer.mp3": {
+    "world": "magic",
+    "key": "answer"
+  },
+  "v1kbye.mp3": {
+    "world": "magic",
+    "key": "bye"
+  },
+  "v1kpause.mp3": {
+    "world": "magic",
+    "key": "pause"
+  },
+  "v1klisten.mp3": {
+    "world": "magic",
+    "key": "listen"
+  },
+  "v1kmore.mp3": {
+    "world": "magic",
+    "key": "more"
+  },
+  "v1k1.mp3": {
+    "world": "magic",
+    "key": "1"
+  },
+  "v1k2.mp3": {
+    "world": "magic",
+    "key": "2"
+  },
+  "v1k3.mp3": {
+    "world": "magic",
+    "key": "3"
+  },
+  "v1k4.mp3": {
+    "world": "magic",
+    "key": "4"
+  },
+  "v1k5.mp3": {
+    "world": "magic",
+    "key": "5"
+  },
+  "v1k6.mp3": {
+    "world": "magic",
+    "key": "6"
+  },
+  "v1k7.mp3": {
+    "world": "magic",
+    "key": "7"
+  },
+  "v1k8.mp3": {
+    "world": "magic",
+    "key": "8"
+  },
+  "v1k9.mp3": {
+    "world": "magic",
+    "key": "9"
+  },
+  "v1k10.mp3": {
+    "world": "magic",
+    "key": "10"
+  },
+  "v1kadd1.mp3": {
+    "world": "magic",
+    "key": "add1"
+  },
+  "v1ksub1.mp3": {
+    "world": "magic",
+    "key": "sub1"
+  },
+  "v1kcheck1.mp3": {
+    "world": "magic",
+    "key": "check1"
+  },
+  "v1kcheck2.mp3": {
+    "world": "magic",
+    "key": "check2"
+  },
+  "v1kcheck3.mp3": {
+    "world": "magic",
+    "key": "check3"
+  },
+  "v1kcheck4.mp3": {
+    "world": "magic",
+    "key": "check4"
+  },
+  "v1kcheck5.mp3": {
+    "world": "magic",
+    "key": "check5"
+  },
+  "v1kcheck6.mp3": {
+    "world": "magic",
+    "key": "check6"
+  },
+  "v1kcheck7.mp3": {
+    "world": "magic",
+    "key": "check7"
+  },
+  "v1kcheck8.mp3": {
+    "world": "magic",
+    "key": "check8"
+  },
+  "v1kcheck9.mp3": {
+    "world": "magic",
+    "key": "check9"
+  },
+  "v1kcheck10.mp3": {
+    "world": "magic",
+    "key": "check10"
+  },
+  "v1kaddSingle1.mp3": {
+    "world": "magic",
+    "key": "addSingle1"
+  },
+  "v1ksubSingle1.mp3": {
+    "world": "magic",
+    "key": "subSingle1"
+  },
+  "v1kexplain.mp3": {
+    "world": "magic",
+    "key": "explain"
+  },
+  "v1kegg.mp3": {
+    "world": "magic",
+    "key": "egg"
+  },
+  "v1kalbumAsk.mp3": {
+    "world": "magic",
+    "key": "albumAsk"
+  },
+  "v1kspecial.mp3": {
+    "world": "magic",
+    "key": "special"
+  },
+  "v1kpet0.mp3": {
+    "world": "magic",
+    "key": "pet0"
+  },
+  "v1kpet1.mp3": {
+    "world": "magic",
+    "key": "pet1"
+  },
+  "v1kpet2.mp3": {
+    "world": "magic",
+    "key": "pet2"
+  },
+  "v1kpet3.mp3": {
+    "world": "magic",
+    "key": "pet3"
+  },
+  "v1kpet4.mp3": {
+    "world": "magic",
+    "key": "pet4"
+  },
+  "v1kpet5.mp3": {
+    "world": "magic",
+    "key": "pet5"
+  },
+  "v1kpet6.mp3": {
+    "world": "magic",
+    "key": "pet6"
+  },
+  "v1kpet7.mp3": {
+    "world": "magic",
+    "key": "pet7"
+  },
+  "v1kpet8.mp3": {
+    "world": "magic",
+    "key": "pet8"
+  },
+  "v1kpet9.mp3": {
+    "world": "magic",
+    "key": "pet9"
+  },
+  "v1kpet10.mp3": {
+    "world": "magic",
+    "key": "pet10"
+  },
+  "v1kpet11.mp3": {
+    "world": "magic",
+    "key": "pet11"
+  },
+  "v1keffort0.mp3": {
+    "world": "magic",
+    "key": "effort0"
+  },
+  "v1keffort1.mp3": {
+    "world": "magic",
+    "key": "effort1"
+  },
+  "v1keffort2.mp3": {
+    "world": "magic",
+    "key": "effort2"
+  },
+  "v1kpredict.mp3": {
+    "world": "magic",
+    "key": "predict"
+  },
+  "v1kpair.mp3": {
+    "world": "magic",
+    "key": "pair"
+  },
+  "v1kquick.mp3": {
+    "world": "magic",
+    "key": "quick"
+  },
+  "v1kboth.mp3": {
+    "world": "magic",
+    "key": "both"
+  },
+  "v1khidden.mp3": {
+    "world": "magic",
+    "key": "hidden"
+  },
+  "v1kestimate.mp3": {
+    "world": "magic",
+    "key": "estimate"
+  },
+  "v1kgap.mp3": {
+    "world": "magic",
+    "key": "gap"
+  },
+  "v1konly.mp3": {
+    "world": "magic",
+    "key": "only"
+  },
+  "v1konward.mp3": {
+    "world": "magic",
+    "key": "onward"
+  },
+  "v1kremain.mp3": {
+    "world": "magic",
+    "key": "remain"
+  },
+  "v1klook.mp3": {
+    "world": "magic",
+    "key": "look"
+  },
+  "v1kagainSlow.mp3": {
+    "world": "magic",
+    "key": "againSlow"
+  },
+  "v1kplus2.mp3": {
+    "world": "magic",
+    "key": "plus21"
+  },
+  "v1kminus2.mp3": {
+    "world": "magic",
+    "key": "minus21"
+  },
+  "v1kplus3.mp3": {
+    "world": "magic",
+    "key": "plus31"
+  },
+  "v1kminus3.mp3": {
+    "world": "magic",
+    "key": "minus31"
+  },
+  "v1kplus4.mp3": {
+    "world": "magic",
+    "key": "plus41"
+  },
+  "v1kminus4.mp3": {
+    "world": "magic",
+    "key": "minus41"
+  },
+  "v1kpeek.mp3": {
+    "world": "magic",
+    "key": "peek"
+  },
+  "v1kredWin.mp3": {
+    "world": "magic",
+    "key": "redWin"
+  },
+  "v1kblueWin.mp3": {
+    "world": "magic",
+    "key": "blueWin"
+  },
+  "v1kcue.mp3": {
+    "world": "magic",
+    "key": "cue"
+  },
+  "v1kstep.mp3": {
+    "world": "magic",
+    "key": "step"
+  },
+  "v1kcolorPair.mp3": {
+    "world": "magic",
+    "key": "colorPair"
+  },
+  "v1k11.mp3": {
+    "world": "magic",
+    "key": "11"
+  },
+  "v1k12.mp3": {
+    "world": "magic",
+    "key": "12"
+  },
+  "v1ksmaller.mp3": {
+    "world": "magic",
+    "key": "smaller"
+  },
+  "v1kpairLess.mp3": {
+    "world": "magic",
+    "key": "pairLess"
+  },
+  "v2kintro.mp3": {
+    "world": "space",
+    "key": "intro"
+  },
+  "v2kspace.mp3": {
+    "world": "space",
+    "key": "space"
+  },
+  "v2kcount2.mp3": {
+    "world": "space",
+    "key": "count2"
+  },
+  "v2kdigit.mp3": {
+    "world": "space",
+    "key": "digit"
+  },
+  "v2kcompare.mp3": {
+    "world": "space",
+    "key": "compare"
+  },
+  "v2kyes0.mp3": {
+    "world": "space",
+    "key": "yes0"
+  },
+  "v2kyes1.mp3": {
+    "world": "space",
+    "key": "yes1"
+  },
+  "v2kyes2.mp3": {
+    "world": "space",
+    "key": "yes2"
+  },
+  "v2kyes3.mp3": {
+    "world": "space",
+    "key": "yes3"
+  },
+  "v2khelp.mp3": {
+    "world": "space",
+    "key": "help"
+  },
+  "v2kagain.mp3": {
+    "world": "space",
+    "key": "again"
+  },
+  "v2kanswer.mp3": {
+    "world": "space",
+    "key": "answer"
+  },
+  "v2kbye.mp3": {
+    "world": "space",
+    "key": "bye"
+  },
+  "v2kpause.mp3": {
+    "world": "space",
+    "key": "pause"
+  },
+  "v2klisten.mp3": {
+    "world": "space",
+    "key": "listen"
+  },
+  "v2kmore.mp3": {
+    "world": "space",
+    "key": "more"
+  },
+  "v2k1.mp3": {
+    "world": "space",
+    "key": "1"
+  },
+  "v2k2.mp3": {
+    "world": "space",
+    "key": "2"
+  },
+  "v2k3.mp3": {
+    "world": "space",
+    "key": "3"
+  },
+  "v2k4.mp3": {
+    "world": "space",
+    "key": "4"
+  },
+  "v2k5.mp3": {
+    "world": "space",
+    "key": "5"
+  },
+  "v2k6.mp3": {
+    "world": "space",
+    "key": "6"
+  },
+  "v2k7.mp3": {
+    "world": "space",
+    "key": "7"
+  },
+  "v2k8.mp3": {
+    "world": "space",
+    "key": "8"
+  },
+  "v2k9.mp3": {
+    "world": "space",
+    "key": "9"
+  },
+  "v2k10.mp3": {
+    "world": "space",
+    "key": "10"
+  },
+  "v2kadd2.mp3": {
+    "world": "space",
+    "key": "add2"
+  },
+  "v2ksub2.mp3": {
+    "world": "space",
+    "key": "sub2"
+  },
+  "v2kcheck1.mp3": {
+    "world": "space",
+    "key": "check1"
+  },
+  "v2kcheck2.mp3": {
+    "world": "space",
+    "key": "check2"
+  },
+  "v2kcheck3.mp3": {
+    "world": "space",
+    "key": "check3"
+  },
+  "v2kcheck4.mp3": {
+    "world": "space",
+    "key": "check4"
+  },
+  "v2kcheck5.mp3": {
+    "world": "space",
+    "key": "check5"
+  },
+  "v2kcheck6.mp3": {
+    "world": "space",
+    "key": "check6"
+  },
+  "v2kcheck7.mp3": {
+    "world": "space",
+    "key": "check7"
+  },
+  "v2kcheck8.mp3": {
+    "world": "space",
+    "key": "check8"
+  },
+  "v2kcheck9.mp3": {
+    "world": "space",
+    "key": "check9"
+  },
+  "v2kcheck10.mp3": {
+    "world": "space",
+    "key": "check10"
+  },
+  "v2kaddSingle2.mp3": {
+    "world": "space",
+    "key": "addSingle2"
+  },
+  "v2ksubSingle2.mp3": {
+    "world": "space",
+    "key": "subSingle2"
+  },
+  "v2kexplain.mp3": {
+    "world": "space",
+    "key": "explain"
+  },
+  "v2kegg.mp3": {
+    "world": "space",
+    "key": "egg"
+  },
+  "v2kalbumAsk.mp3": {
+    "world": "space",
+    "key": "albumAsk"
+  },
+  "v2kspecial.mp3": {
+    "world": "space",
+    "key": "special"
+  },
+  "v2kpet0.mp3": {
+    "world": "space",
+    "key": "pet0"
+  },
+  "v2kpet1.mp3": {
+    "world": "space",
+    "key": "pet1"
+  },
+  "v2kpet2.mp3": {
+    "world": "space",
+    "key": "pet2"
+  },
+  "v2kpet3.mp3": {
+    "world": "space",
+    "key": "pet3"
+  },
+  "v2kpet4.mp3": {
+    "world": "space",
+    "key": "pet4"
+  },
+  "v2kpet5.mp3": {
+    "world": "space",
+    "key": "pet5"
+  },
+  "v2kpet6.mp3": {
+    "world": "space",
+    "key": "pet6"
+  },
+  "v2kpet7.mp3": {
+    "world": "space",
+    "key": "pet7"
+  },
+  "v2kpet8.mp3": {
+    "world": "space",
+    "key": "pet8"
+  },
+  "v2kpet9.mp3": {
+    "world": "space",
+    "key": "pet9"
+  },
+  "v2kpet10.mp3": {
+    "world": "space",
+    "key": "pet10"
+  },
+  "v2kpet11.mp3": {
+    "world": "space",
+    "key": "pet11"
+  },
+  "v2keffort0.mp3": {
+    "world": "space",
+    "key": "effort0"
+  },
+  "v2keffort1.mp3": {
+    "world": "space",
+    "key": "effort1"
+  },
+  "v2keffort2.mp3": {
+    "world": "space",
+    "key": "effort2"
+  },
+  "v2kpredict.mp3": {
+    "world": "space",
+    "key": "predict"
+  },
+  "v2kpair.mp3": {
+    "world": "space",
+    "key": "pair"
+  },
+  "v2kquick.mp3": {
+    "world": "space",
+    "key": "quick"
+  },
+  "v2kboth.mp3": {
+    "world": "space",
+    "key": "both"
+  },
+  "v2khidden.mp3": {
+    "world": "space",
+    "key": "hidden"
+  },
+  "v2kestimate.mp3": {
+    "world": "space",
+    "key": "estimate"
+  },
+  "v2kgap.mp3": {
+    "world": "space",
+    "key": "gap"
+  },
+  "v2konly.mp3": {
+    "world": "space",
+    "key": "only"
+  },
+  "v2konward.mp3": {
+    "world": "space",
+    "key": "onward"
+  },
+  "v2kremain.mp3": {
+    "world": "space",
+    "key": "remain"
+  },
+  "v2klook.mp3": {
+    "world": "space",
+    "key": "look"
+  },
+  "v2kagainSlow.mp3": {
+    "world": "space",
+    "key": "againSlow"
+  },
+  "v2kplus2.mp3": {
+    "world": "space",
+    "key": "plus22"
+  },
+  "v2kminus2.mp3": {
+    "world": "space",
+    "key": "minus22"
+  },
+  "v2kplus3.mp3": {
+    "world": "space",
+    "key": "plus32"
+  },
+  "v2kminus3.mp3": {
+    "world": "space",
+    "key": "minus32"
+  },
+  "v2kplus4.mp3": {
+    "world": "space",
+    "key": "plus42"
+  },
+  "v2kminus4.mp3": {
+    "world": "space",
+    "key": "minus42"
+  },
+  "v2kpeek.mp3": {
+    "world": "space",
+    "key": "peek"
+  },
+  "v2kredWin.mp3": {
+    "world": "space",
+    "key": "redWin"
+  },
+  "v2kblueWin.mp3": {
+    "world": "space",
+    "key": "blueWin"
+  },
+  "v2kcue.mp3": {
+    "world": "space",
+    "key": "cue"
+  },
+  "v2kstep.mp3": {
+    "world": "space",
+    "key": "step"
+  },
+  "v2kcolorPair.mp3": {
+    "world": "space",
+    "key": "colorPair"
+  },
+  "v2k11.mp3": {
+    "world": "space",
+    "key": "11"
+  },
+  "v2k12.mp3": {
+    "world": "space",
+    "key": "12"
+  },
+  "v2ksmaller.mp3": {
+    "world": "space",
+    "key": "smaller"
+  },
+  "v2kpairLess.mp3": {
+    "world": "space",
+    "key": "pairLess"
+  }
+}

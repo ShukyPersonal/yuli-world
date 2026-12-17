@@ -1,0 +1,11 @@
+dist/
+public/voice/
+*.bin
+*.aiff
+*.mp3
+*.wav
+*.log
+.env*
+__pycache__/
+.DS_Store
+node_modules/
